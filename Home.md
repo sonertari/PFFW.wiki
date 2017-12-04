@@ -1,34 +1,31 @@
-##Here are a couple of screenshots of PFFW:
+## Here are a couple of screenshots of PFFW:
 
-![PffwInfoPf](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwInfoPf.png)
+![PfGraphsStates](https://github.com/sonertari/PFFW/blob/master/screenshots/PfGraphsStates.png)
 
-![PffwInfoSystem](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwInfoSystem.png)
+![PfStatisticsLive](https://github.com/sonertari/PFFW/blob/master/screenshots/PfStatisticsLive.png)
 
-![PffwInfoHosts](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwInfoHosts.png)
+![PfInfoRules](https://github.com/sonertari/PFFW/blob/master/screenshots/PfInfoRules.png)
 
-![PffwInfoInterfaces](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwInfoInterfaces.png)
+![PfInfoStates](https://github.com/sonertari/PFFW/blob/master/screenshots/PfInfoStates.png)
 
-![PffwInfoStates](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwInfoStates.png)
+![PfLogsArchives](https://github.com/sonertari/PFFW/blob/master/screenshots/PfLogsArchives.png)
 
-![PffwStatisticsLive](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwStatisticsLive.png)
+![SystemConfigBasic](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemConfigBasic.png)
 
-![PffwGraphsStates](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwGraphsStates.png)
+![SystemConfigInit](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemConfigInit.png)
 
-![PffwLogsArchives](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwLogsArchives.png)
+![SystemConfigNetwork](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemConfigNetwork.png)
 
-![PffwRulesInfo](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwRulesInfo.png)
+![SystemConfigWUI](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemConfigWUI.png)
 
-![PffwConfigSystem](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigSystem.png)
+![SystemConfigWUI_Turkish](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemConfigWUI_Turkish.png)
 
-![PffwConfigNetwork](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigNetwork.png)
+![DHCPConfig](https://github.com/sonertari/PFFW/blob/master/screenshots/DHCPConfig.png)
 
-![PffwConfigDHCP](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigDHCP.png)
+![DNSConfig](https://github.com/sonertari/PFFW/blob/master/screenshots/DNSConfig.png)
 
-![PffwConfigDNS](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigDNS.png)
+![PfInfoInterfaces](https://github.com/sonertari/PFFW/blob/master/screenshots/PfInfoInterfaces.png)
 
-![PffwConfigInit](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigInit.png)
+![PfInfoPf](https://github.com/sonertari/PFFW/blob/master/screenshots/PfInfoPf.png)
 
-![PffwConfigWUI](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigWUI.png)
-
-![PffwConfigWUI_Turkish](https://github.com/sonertari/PFFW/blob/master/screenshots/PffwConfigWUI_Turkish.png)
-
+![SystemProcesses](https://github.com/sonertari/PFFW/blob/master/screenshots/SystemProcesses.png)
